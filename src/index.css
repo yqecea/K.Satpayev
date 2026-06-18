@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-bg-base: var(--bg-base);
+  --color-bg-panel: var(--bg-panel);
+  --color-border-ui: var(--border-ui);
+  --color-accent: var(--accent);
+}
+
+:root {
+  /* Default Navy Theme (Академиялық көк) */
+  --primary: #002045;
+  --primary-hover: #1a365d;
+  --bg-base: #f7fafc;
+  --bg-panel: #ffffff;
+  --border-ui: #e2e8f0;
+  --accent: #616132;
+}
+
+[data-theme="sepia"] {
+  /* Sepia/Historical Theme (Тарихи сепия) */
+  --primary: #4a3329;
+  --primary-hover: #3a2720;
+  --bg-base: #faf6ef;
+  --bg-panel: #fdfaf3;
+  --border-ui: #e8dfcf;
+  --accent: #8b4513;
+}
+
+[data-theme="mono"] {
+  /* Minimalist Mono (Монохромды минимализм) */
+  --primary: #111111;
+  --primary-hover: #333333;
+  --bg-base: #f5f5f5;
+  --bg-panel: #ffffff;
+  --border-ui: #dddddd;
+  --accent: #555555;
+}
